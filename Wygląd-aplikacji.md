@@ -1,0 +1,3 @@
+## Źródło
+W projekcie korzystać będziemy z antd, jednak od strony UI celować będziemy w grafikę, która zaprezentowana jest na poniższej stronie:
+[http://preview.themeforest.net/item/egret-react-redux-material-design-admin-dashboard-template/full_screen_preview/24673283?_ga=2.163535679.285627568.1649105070-228673363.1649105070](http://preview.themeforest.net/item/egret-react-redux-material-design-admin-dashboard-template/full_screen_preview/24673283?_ga=2.163535679.285627568.1649105070-228673363.1649105070)
