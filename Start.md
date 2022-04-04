@@ -1,0 +1,1 @@
+Tutaj będą umieszczane wszystkie najważniejsze rzeczy dotyczące systemu.
