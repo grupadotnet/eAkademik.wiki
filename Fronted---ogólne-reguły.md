@@ -9,3 +9,7 @@
 
 ## React
 - Korzystamy tylko z komponentów funkcyjnych
+
+## UX
+- Każda asynchroniczna akcja musi pokazywać jakiegoś loading spinnera
+- Błędy aplikacji powinny zostać odpowiednio obsłużone
