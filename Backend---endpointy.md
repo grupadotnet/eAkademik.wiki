@@ -1,0 +1,13 @@
+Wykaz endpointów, które powinny znaleźć się wewnątrz backendu
+
+Każdy endpoint zaczyna się od /api
+
+## Autoryzacja
+- POST: /api/auth/login - 200 { login: string, firstName: string; lastName: string }
+
+## Użytkownicy systemowi
+- GET: /api/users - pobranie wszystkich użytkowników
+- GET: /api/users/{id} - pobranie użytkownika
+- POST: /api/users - tworzenie użytkownika
+- PATCH: /api/users/{id} - aktualizacja użytkownika
+- DELETE: /api/users/{id} - usunięcie użytkownika
