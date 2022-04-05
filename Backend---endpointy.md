@@ -1,8 +1,8 @@
 Wykaz endpointów, które powinny znaleźć się wewnątrz backendu
 
-Każdy endpoint zaczyna się od /api
+Każdy endpoint zaczyna się od _/api_
 
-Szczegóły endpointów dostępne są w Swaggerze
+**Szczegóły endpointów dostępne są w Swaggerze**
 
 ## Autoryzacja
 - POST: /api/auth/login - logowanie do aplikacji
