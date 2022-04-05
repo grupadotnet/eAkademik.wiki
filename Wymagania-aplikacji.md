@@ -24,3 +24,4 @@ Głównym celem projektu jest przygotowanie aplikacji, która zdigitalizuje akad
 - Bezpieczeństwo apki
 - Szybkość działania
 - Responsywność części klienckiej
+- Wielojęzyczność
