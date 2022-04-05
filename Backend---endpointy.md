@@ -3,7 +3,7 @@ Wykaz endpointów, które powinny znaleźć się wewnątrz backendu
 Każdy endpoint zaczyna się od /api
 
 ## Autoryzacja
-- POST: /api/auth/login - 200 { login: string, firstName: string; lastName: string }
+- POST: /api/auth/login - logowanie do aplikacji
 
 ## Użytkownicy systemowi
 - GET: /api/users - pobranie wszystkich użytkowników
