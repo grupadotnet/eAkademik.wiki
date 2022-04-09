@@ -9,3 +9,9 @@
 `git status` - wyświetlenie plików, które zostały zmienione (wszystkie powinny być na zielono)
 
 `git commit -m "<treść commit'a>"` - utworzenie commita. Czyli zapisanie jakiegoś konkretnego stanu w historii.
+
+`git checkout -b <branch>` - przejście na nowego brancha (na nim tworzymy nowe feature)
+
+`git checkout <branch>` - przejście na istniejącego brancha
+
+`git branch -d <branch>` - usunięcie brancha (!Nigdy nie usuwać main'a!)
